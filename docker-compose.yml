@@ -1,0 +1,8 @@
+version: "3.9"
+
+services:
+  web:
+    image: drupal:10-apache
+    container_name: drupal_web
+    ports:
+      - "8080:80"
